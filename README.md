@@ -88,6 +88,32 @@ Which operations an agent can call, which act, and which need a human in the loo
 
 - [Vantaca Agentic Access](https://apis.io/agentic-access/vantaca/vantaca-agentic-access/)
 
+#### JSON Schema (15)
+
+The data models the API reads and writes.
+
+- [actionTypeSteps](https://apis.io/schemas/vantaca/vantaca-action-type-steps/)
+- [collectionList](https://apis.io/schemas/vantaca/vantaca-collection-list/)
+- [createProvider](https://apis.io/schemas/vantaca/vantaca-create-provider/)
+- [createViolation](https://apis.io/schemas/vantaca/vantaca-create-violation/)
+- [getAssociationDetails](https://apis.io/schemas/vantaca/vantaca-get-association-details/)
+- [getBankAccountList](https://apis.io/schemas/vantaca/vantaca-get-bank-account-list/)
+- [getBoardInvoice](https://apis.io/schemas/vantaca/vantaca-get-board-invoice/)
+- [getBoardInvoiceList](https://apis.io/schemas/vantaca/vantaca-get-board-invoice-list/)
+- [getHomeownerAccountInfo](https://apis.io/schemas/vantaca/vantaca-get-homeowner-account-info/)
+- [getProviderList](https://apis.io/schemas/vantaca/vantaca-get-provider-list/)
+- [glTransactionHistory](https://apis.io/schemas/vantaca/vantaca-gl-transaction-history/)
+- [listInvoices](https://apis.io/schemas/vantaca/vantaca-list-invoices/)
+- [responseSuccess](https://apis.io/schemas/vantaca/vantaca-response-success/)
+- [TenantData](https://apis.io/schemas/vantaca/vantaca-tenant-data/)
+- [violationList](https://apis.io/schemas/vantaca/vantaca-violation-list/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Vantaca Context](https://apis.io/jsonld/vantaca/vantaca-context/)
+
 #### Collections (3)
 
 Postman and Open Collection request collections.
@@ -95,6 +121,12 @@ Postman and Open Collection request collections.
 - [Vantaca's Standard APIs /AP/ /AP/ /AP/ API](https://apis.io/collections/vantaca/open-vantaca-ap-api/)
 - [Vantaca's Standard APIs /AP/ /AP/ /read/ API](https://apis.io/collections/vantaca/open-vantaca-read-api/)
 - [Vantaca's Standard APIs /AP/ /AP/ /write/ API](https://apis.io/collections/vantaca/open-vantaca-write-api/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Vantaca API Rules](https://apis.io/rules/vantaca/vantaca-rules/)
 
 #### Security (2)
 
@@ -126,23 +158,27 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.vantaca.com)
-- [Documentation](https://app.swaggerhub.com/apis/Vantaca/vantacaStandard/3.8.0)
+- [Support](https://support.vantaca.com/hc/en-us/requests/new?__hstc=233546881.273f71d7592768dfad837484cd0c8b17.1687355390577.1688596102941.1688603587250.11&__hssc=233546881.18.1688603587250&__hsfp=771306454)
 - [Blog](https://www.vantaca.com/blog)
+- [Security](https://www.vantaca.com/security)
+- [Compliance](https://www.vantaca.com/security)
+- [Terms of service](https://www.vantaca.com/terms-of-service)
+- [Privacy policy](https://www.vantaca.com/privacy-policy)
 
 ## API Evangelist rating
 
-**Kin Score 21.4** — emerging · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 24.2** — emerging · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
-| Discoverability | 66.1 |
-| Contract quality | 41.4 |
-| Contract governance | 0.0 |
-| Operational transparency | 7.9 |
+| Discoverability | 73.2 |
+| Contract quality | 45.6 |
+| Contract governance | 13.6 |
+| Operational transparency | 7.1 |
 | Developer ergonomics | 10.7 |
-| Access clarity | 13.2 |
+| Access clarity | 14.9 |
 
-**Agent readiness 19.6** — agent-aware
+**Agent readiness 18.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -165,8 +201,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | — |
+| Operation Distinctiveness | — |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 10.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 4.9** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/vantaca/](https://apis.io/providers/vantaca/).
 
