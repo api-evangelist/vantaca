@@ -64,7 +64,7 @@
 > Full detail: **[Where this data comes from](https://apievangelist.com/about/where-our-data-comes-from)**
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
-Vantaca is a cloud-based community association and HOA management software platform for management companies, boards, and homeowners - covering accounting and accounts payable, homeowner accounts and ledgers, action-item workflow automation (violations, architectural/ARC requests, work orders, collections), communications, and vendor/service-provider management. Vantaca exposes a documented public REST API - "Vantaca's Standard APIs" (v3.8.0), a JSON web service at api.vantaca.net. The OpenAPI is published on SwaggerHub, but access is not self-serve - each Vantaca customer grants a vendor scoped credentials (company, login, pwd) to their own dataset over Basic authentication, with the vendor's IP address(es) whitelisted. Vendors request credentials via vendorsupport@vantaca.com.
+Vantaca provides AI‑first HOA management software designed for community association management companies, boards, and homeowners. The platform automates accounting, accounts payable, homeowner ledgers, and workflow processes such as violations, architectural requests, work orders, and collections. It also offers communication tools, vendor and service‑provider management, and detailed reporting to improve financials and operational efficiency. Vantaca exposes a public REST API (Standard APIs v3.8.0) hosted at api.vantaca.net, with OpenAPI specifications available on SwaggerHub. While the API is not self‑serve, customers can grant vendor‑scoped credentials for secure, IP‑restricted access.
 
 **Areas:** HOA · Community Association Management · CAM · Property Management · Real Estate · Accounting · Workflow Automation · Vendor Management
 
@@ -158,6 +158,7 @@ What the API costs to run, by operation.
 Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
 
 - [Website](https://www.vantaca.com)
+- [Sign up](https://community.vantaca.com/entry/register?Target=https%3A%2F%2Fcommunity.vantaca.com%2F)
 - [Support](https://support.vantaca.com/hc/en-us/requests/new?__hstc=233546881.273f71d7592768dfad837484cd0c8b17.1687355390577.1688596102941.1688603587250.11&__hssc=233546881.18.1688603587250&__hsfp=771306454)
 - [Blog](https://www.vantaca.com/blog)
 - [Security](https://www.vantaca.com/security)
